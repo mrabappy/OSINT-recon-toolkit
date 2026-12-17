@@ -1,0 +1,10 @@
+# Local passive recon outputs
+output/
+
+# Environment & local log files
+.env
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
