@@ -1,0 +1,18 @@
+<svg width="1000" height="180" viewBox="0 0 1000 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="180" rx="12" fill="#0D1117" />
+  <rect x="1" y="1" width="998" height="178" rx="11" stroke="#30363D" stroke-width="2" />
+  <path d="M0 45H1000M0 90H1000M0 135H1000M200 0V180M400 0V180M600 0V180M800 0V180" stroke="#161B22" stroke-width="1" />
+  <rect x="40" y="32" width="60" height="4" rx="2" fill="#38BDF8" />
+  <rect x="900" y="144" width="60" height="4" rx="2" fill="#34D399" />
+  <text x="500" y="80" text-anchor="middle" fill="#E6EDF3" font-family="Segoe UI, Inter, sans-serif" font-size="30" font-weight="700" letter-spacing="2">
+    OSINT RECON TOOLKIT
+  </text>
+  <text x="500" y="114" text-anchor="middle" fill="#38BDF8" font-family="Consolas, monospace" font-size="15" font-weight="600" letter-spacing="3">
+    FOOTPRINTING // DNS // HEADER ANALYSIS
+  </text>
+  <rect x="355" y="130" width="290" height="26" rx="13" fill="#161B22" stroke="#34D399" stroke-width="1" />
+  <circle cx="375" cy="143" r="4" fill="#34D399" />
+  <text x="508" y="147" text-anchor="middle" fill="#34D399" font-family="Consolas, monospace" font-size="12" font-weight="600">
+    PASSIVE &amp; AUTHORIZED OSINT
+  </text>
+</svg>
